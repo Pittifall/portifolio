@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#0B1D33"/>
+  <!-- corner brackets, matching the blueprint corner marks on the site -->
+  <path d="M8 20 V8 H20" fill="none" stroke="#4FD1FF" stroke-width="3"/>
+  <path d="M56 44 V56 H44" fill="none" stroke="#4FD1FF" stroke-width="3"/>
+  <!-- monogram -->
+  <text x="32" y="40" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="24" font-weight="700" fill="#E8EEF4">IMA</text>
+</svg>
